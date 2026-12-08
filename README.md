@@ -94,7 +94,7 @@ The pinned file is committed to this repo so results are reproducible. To update
 
 ### 2. DuckDuckGo Tracker Radar
 
-Path: `data/domains/` (not committed — 46 876 JSON files, ~674 MB)
+Path: `data/domains/` (not committed -- 46 876 JSON files, ~674 MB)
 
 Download from: <https://github.com/duckduckgo/tracker-radar>
 
