@@ -1,0 +1,12 @@
+[
+  {"id": 6,  "domain": "rba.co.rw",      "url": "https://www.rba.co.rw",              "category": "News",    "note": "replaced rwandatv.rw (NXDOMAIN)"},
+  {"id": 7,  "domain": "allafrica.com",  "url": "https://allafrica.com/rwanda/",       "category": "News"},
+  {"id": 8,  "domain": "bk.rw",          "url": "https://www.bk.rw",           "category": "Banking"},
+  {"id": 9,  "domain": "bancabc.co.rw",  "url": "https://www.bancabc.co.rw",   "category": "Banking"},
+  {"id": 10, "domain": "ecobank.com",    "url": "https://www.ecobank.com/rw",  "category": "Banking"},
+  {"id": 11, "domain": "irembo.gov.rw",  "url": "https://irembo.gov.rw",       "category": "Government"},
+  {"id": 12, "domain": "rra.gov.rw",     "url": "https://www.rra.gov.rw",      "category": "Government"},
+  {"id": 17, "domain": "reb.rw",         "url": "https://www.reb.rw",          "category": "Education"},
+  {"id": 18, "domain": "jali.rw",        "url": "https://www.jali.rw",         "category": "Shopping"},
+  {"id": 19, "domain": "paypack.rw",     "url": "https://www.paypack.rw",      "category": "Shopping"}
+]

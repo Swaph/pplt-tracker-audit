@@ -1,0 +1,155 @@
+{
+  "site_id": 7,
+  "domain": "allafrica.com",
+  "category": "News",
+  "target_url": "https://allafrica.com/rwanda/",
+  "actual_urls_seen": [
+    "https://allafrica.com/rwanda/"
+  ],
+  "condition": "Accepted",
+  "runs_completed": 3,
+  "runs_failed": 0,
+  "total_bytes_mean": 2348741.67,
+  "tracker_bytes_mean": 1852849.33,
+  "tracker_share_pct_mean": 78.7033,
+  "tracker_share_pct_stdev": 2.1742,
+  "post_reload_tracker_share_pct_mean": 0.0,
+  "banner_found": false,
+  "banner_interacted": false,
+  "cost_estimates": {
+    "mtn_daily_1500mb": {
+      "rwf_per_mb": 0.33,
+      "estimated_cost_rwf": 0.583115,
+      "reporting_anchor": true
+    },
+    "mtn_segmented_daily": {
+      "rwf_per_mb": 0.2,
+      "estimated_cost_rwf": 0.353403,
+      "reporting_anchor": false
+    },
+    "mtn_monthly_30gb": {
+      "rwf_per_mb": 0.33,
+      "estimated_cost_rwf": 0.583115,
+      "reporting_anchor": false
+    },
+    "airtel_daily_1gb": {
+      "rwf_per_mb": 0.2,
+      "estimated_cost_rwf": 0.353403,
+      "reporting_anchor": true
+    },
+    "airtel_48hr_3500mb": {
+      "rwf_per_mb": 0.14,
+      "estimated_cost_rwf": 0.247382,
+      "reporting_anchor": false
+    },
+    "airtel_smarta_30gb": {
+      "rwf_per_mb": 0.1,
+      "estimated_cost_rwf": 0.176701,
+      "reporting_anchor": false
+    },
+    "airtel_combo_60gb": {
+      "rwf_per_mb": 0.08,
+      "estimated_cost_rwf": 0.141361,
+      "reporting_anchor": true
+    },
+    "airtel_monthly_30gb": {
+      "rwf_per_mb": 0.33,
+      "estimated_cost_rwf": 0.583115,
+      "reporting_anchor": false
+    },
+    "rura_mtn_inbundle": {
+      "rwf_per_mb": 0.85,
+      "estimated_cost_rwf": 1.501963,
+      "reporting_anchor": true
+    },
+    "rura_airtel_inbundle": {
+      "rwf_per_mb": 0.23,
+      "estimated_cost_rwf": 0.406413,
+      "reporting_anchor": false
+    },
+    "mtn_out_of_bundle": {
+      "rwf_per_mb": 10.0,
+      "estimated_cost_rwf": 17.670148,
+      "reporting_anchor": false
+    },
+    "airtel_out_of_bundle": {
+      "rwf_per_mb": 5.0,
+      "estimated_cost_rwf": 8.835074,
+      "reporting_anchor": false
+    }
+  },
+  "rura_reference_quarter": "Q1_2026",
+  "rura_quarterly_tariffs": {
+    "MTN_Rwandacell": {
+      "Q2_2025": 0.9702,
+      "Q3_2025": 0.9594,
+      "Q4_2025": 0.8573,
+      "Q1_2026": 0.8463,
+      "Q2_2026": 0.9967
+    },
+    "Airtel_Rwanda": {
+      "Q2_2025": 0.2683,
+      "Q3_2025": 0.2475,
+      "Q4_2025": 0.2433,
+      "Q1_2026": 0.231,
+      "Q2_2026": 0.231
+    },
+    "National_ISP_Average": {
+      "Q2_2025": 0.8543,
+      "Q3_2025": 0.8328,
+      "Q4_2025": 0.7597,
+      "Q1_2026": 0.7556,
+      "Q2_2026": 0.7894
+    }
+  },
+  "run_summaries": [
+    {
+      "run_number": 1,
+      "status": "SUCCESS_NETWORKIDLE",
+      "run_status": "success",
+      "retry_attempts": 0,
+      "total_bytes": 2191037,
+      "tracker_bytes": 1681320,
+      "tracker_share_pct": 76.74,
+      "duration_s": 21.2,
+      "request_accounting": {
+        "total_requests": 154,
+        "har_transfer_size": 144,
+        "har_cached": 10,
+        "header_fallback": 0
+      }
+    },
+    {
+      "run_number": 2,
+      "status": "SUCCESS_NETWORKIDLE",
+      "run_status": "success",
+      "retry_attempts": 0,
+      "total_bytes": 2732613,
+      "tracker_bytes": 2214546,
+      "tracker_share_pct": 81.04,
+      "duration_s": 23.28,
+      "request_accounting": {
+        "total_requests": 194,
+        "har_transfer_size": 183,
+        "har_cached": 11,
+        "header_fallback": 0
+      }
+    },
+    {
+      "run_number": 3,
+      "status": "SUCCESS_DOMCONTENTLOADED",
+      "run_status": "success",
+      "retry_attempts": 0,
+      "total_bytes": 2122575,
+      "tracker_bytes": 1662682,
+      "tracker_share_pct": 78.33,
+      "duration_s": 53.73,
+      "request_accounting": {
+        "total_requests": 135,
+        "har_transfer_size": 125,
+        "har_cached": 10,
+        "header_fallback": 0
+      }
+    }
+  ]
+}

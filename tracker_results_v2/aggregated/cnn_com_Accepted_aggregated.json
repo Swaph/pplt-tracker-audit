@@ -1,0 +1,187 @@
+{
+  "site_id": 21,
+  "domain": "cnn.com",
+  "category": "Benchmark",
+  "target_url": "https://www.cnn.com",
+  "actual_urls_seen": [
+    "https://edition.cnn.com/"
+  ],
+  "condition": "Accepted",
+  "runs_completed": 5,
+  "runs_failed": 0,
+  "total_bytes_mean": 16314931.6,
+  "tracker_bytes_mean": 7022349,
+  "tracker_share_pct_mean": 43.002,
+  "tracker_share_pct_stdev": 1.6742,
+  "post_reload_tracker_share_pct_mean": 0.0,
+  "banner_found": false,
+  "banner_interacted": false,
+  "cost_estimates": {
+    "mtn_daily_1500mb": {
+      "rwf_per_mb": 0.33,
+      "estimated_cost_rwf": 2.210021,
+      "reporting_anchor": true
+    },
+    "mtn_segmented_daily": {
+      "rwf_per_mb": 0.2,
+      "estimated_cost_rwf": 1.339407,
+      "reporting_anchor": false
+    },
+    "mtn_monthly_30gb": {
+      "rwf_per_mb": 0.33,
+      "estimated_cost_rwf": 2.210021,
+      "reporting_anchor": false
+    },
+    "airtel_daily_1gb": {
+      "rwf_per_mb": 0.2,
+      "estimated_cost_rwf": 1.339407,
+      "reporting_anchor": true
+    },
+    "airtel_48hr_3500mb": {
+      "rwf_per_mb": 0.14,
+      "estimated_cost_rwf": 0.937585,
+      "reporting_anchor": false
+    },
+    "airtel_smarta_30gb": {
+      "rwf_per_mb": 0.1,
+      "estimated_cost_rwf": 0.669703,
+      "reporting_anchor": false
+    },
+    "airtel_combo_60gb": {
+      "rwf_per_mb": 0.08,
+      "estimated_cost_rwf": 0.535763,
+      "reporting_anchor": true
+    },
+    "airtel_monthly_30gb": {
+      "rwf_per_mb": 0.33,
+      "estimated_cost_rwf": 2.210021,
+      "reporting_anchor": false
+    },
+    "rura_mtn_inbundle": {
+      "rwf_per_mb": 0.85,
+      "estimated_cost_rwf": 5.692479,
+      "reporting_anchor": true
+    },
+    "rura_airtel_inbundle": {
+      "rwf_per_mb": 0.23,
+      "estimated_cost_rwf": 1.540318,
+      "reporting_anchor": false
+    },
+    "mtn_out_of_bundle": {
+      "rwf_per_mb": 10.0,
+      "estimated_cost_rwf": 66.970339,
+      "reporting_anchor": false
+    },
+    "airtel_out_of_bundle": {
+      "rwf_per_mb": 5.0,
+      "estimated_cost_rwf": 33.485169,
+      "reporting_anchor": false
+    }
+  },
+  "rura_reference_quarter": "Q1_2026",
+  "rura_quarterly_tariffs": {
+    "MTN_Rwandacell": {
+      "Q2_2025": 0.9702,
+      "Q3_2025": 0.9594,
+      "Q4_2025": 0.8573,
+      "Q1_2026": 0.8463,
+      "Q2_2026": 0.9967
+    },
+    "Airtel_Rwanda": {
+      "Q2_2025": 0.2683,
+      "Q3_2025": 0.2475,
+      "Q4_2025": 0.2433,
+      "Q1_2026": 0.231,
+      "Q2_2026": 0.231
+    },
+    "National_ISP_Average": {
+      "Q2_2025": 0.8543,
+      "Q3_2025": 0.8328,
+      "Q4_2025": 0.7597,
+      "Q1_2026": 0.7556,
+      "Q2_2026": 0.7894
+    }
+  },
+  "run_summaries": [
+    {
+      "run_number": 1,
+      "status": "SUCCESS_DOMCONTENTLOADED",
+      "run_status": "success",
+      "retry_attempts": 0,
+      "total_bytes": 16712703,
+      "tracker_bytes": 7419794,
+      "tracker_share_pct": 44.4,
+      "duration_s": 31.21,
+      "request_accounting": {
+        "total_requests": 1010,
+        "har_transfer_size": 995,
+        "har_cached": 9,
+        "header_fallback": 6
+      }
+    },
+    {
+      "run_number": 2,
+      "status": "SUCCESS_DOMCONTENTLOADED",
+      "run_status": "success",
+      "retry_attempts": 0,
+      "total_bytes": 16648704,
+      "tracker_bytes": 7355848,
+      "tracker_share_pct": 44.18,
+      "duration_s": 28.86,
+      "request_accounting": {
+        "total_requests": 811,
+        "har_transfer_size": 800,
+        "har_cached": 4,
+        "header_fallback": 7
+      }
+    },
+    {
+      "run_number": 3,
+      "status": "SUCCESS_DOMCONTENTLOADED",
+      "run_status": "success",
+      "retry_attempts": 0,
+      "total_bytes": 16618869,
+      "tracker_bytes": 7325993,
+      "tracker_share_pct": 44.08,
+      "duration_s": 28.76,
+      "request_accounting": {
+        "total_requests": 830,
+        "har_transfer_size": 821,
+        "har_cached": 4,
+        "header_fallback": 5
+      }
+    },
+    {
+      "run_number": 4,
+      "status": "SUCCESS_DOMCONTENTLOADED",
+      "run_status": "success",
+      "retry_attempts": 0,
+      "total_bytes": 15830706,
+      "tracker_bytes": 6538558,
+      "tracker_share_pct": 41.3,
+      "duration_s": 30.2,
+      "request_accounting": {
+        "total_requests": 980,
+        "har_transfer_size": 976,
+        "har_cached": 4,
+        "header_fallback": 0
+      }
+    },
+    {
+      "run_number": 5,
+      "status": "SUCCESS_DOMCONTENTLOADED",
+      "run_status": "success",
+      "retry_attempts": 0,
+      "total_bytes": 15763676,
+      "tracker_bytes": 6471552,
+      "tracker_share_pct": 41.05,
+      "duration_s": 27.72,
+      "request_accounting": {
+        "total_requests": 855,
+        "har_transfer_size": 850,
+        "har_cached": 5,
+        "header_fallback": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "source": "tracker_results",
+  "ep_sha256": "9A004D4AF9CFA6E494E3EAE4EFBEA5FAA217C449C145D968EC105B15C82D9588",
+  "ep_rules": 43562,
+  "ep_list_header": "! Version: 202611232225 | ! Last modified: 23 Nov 2026 22:25 UTC",
+  "tracker_radar_files": 46876,
+  "runs_reclassified": 109,
+  "comparison": [
+    {
+      "domain": "auca.ac.rw",
+      "condition": "Accepted",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 3.15,
+      "new_tracker_share_pct_mean": 3.15,
+      "delta_mean": 0.0
+    },
+    {
+      "domain": "auca.ac.rw",
+      "condition": "Initial_Load",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 9.6233,
+      "new_tracker_share_pct_mean": 9.6233,
+      "delta_mean": 0.0
+    },
+    {
+      "domain": "auca.ac.rw",
+      "condition": "Rejected",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 9.4967,
+      "new_tracker_share_pct_mean": 9.4967,
+      "delta_mean": 0.0
+    },
+    {
+      "domain": "bbc.com",
+      "condition": "Accepted",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 48.0167,
+      "new_tracker_share_pct_mean": 48.0167,
+      "delta_mean": 0.0
+    },
+    {
+      "domain": "bbc.com",
+      "condition": "Initial_Load",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 47.72,
+      "new_tracker_share_pct_mean": 47.72,
+      "delta_mean": 0.0
+    },
+    {
+      "domain": "bbc.com",
+      "condition": "Rejected",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 48.0233,
+      "new_tracker_share_pct_mean": 48.0233,
+      "delta_mean": 0.0
+    },
+    {
+      "domain": "cnn.com",
+      "condition": "Accepted",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 4.4167,
+      "new_tracker_share_pct_mean": 4.4167,
+      "delta_mean": 0.0
+    },
+    {
+      "domain": "cnn.com",
+      "condition": "Initial_Load",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 5.1767,
+      "new_tracker_share_pct_mean": 5.1767,
+      "delta_mean": 0.0
+    },
+    {
+      "domain": "cnn.com",
+      "condition": "Rejected",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 16.0167,
+      "new_tracker_share_pct_mean": 15.99,
+      "delta_mean": -0.0267
+    },
+    {
+      "domain": "igihe.com",
+      "condition": "Accepted",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 0.6,
+      "new_tracker_share_pct_mean": 0.6033,
+      "delta_mean": 0.0033
+    },
+    {
+      "domain": "igihe.com",
+      "condition": "Initial_Load",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 0.6067,
+      "new_tracker_share_pct_mean": 0.61,
+      "delta_mean": 0.0033
+    },
+    {
+      "domain": "igihe.com",
+      "condition": "Rejected",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 0.6,
+      "new_tracker_share_pct_mean": 0.6067,
+      "delta_mean": 0.0067
+    },
+    {
+      "domain": "kigalitoday.com",
+      "condition": "Accepted",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 10.5567,
+      "new_tracker_share_pct_mean": 10.5567,
+      "delta_mean": 0.0
+    },
+    {
+      "domain": "kigalitoday.com",
+      "condition": "Initial_Load",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 7.4633,
+      "new_tracker_share_pct_mean": 7.4833,
+      "delta_mean": 0.02
+    },
+    {
+      "domain": "kigalitoday.com",
+      "condition": "Rejected",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 9.69,
+      "new_tracker_share_pct_mean": 9.7033,
+      "delta_mean": 0.0133
+    },
+    {
+      "domain": "ktpress.rw",
+      "condition": "Accepted",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 40.4367,
+      "new_tracker_share_pct_mean": 40.4367,
+      "delta_mean": 0.0
+    },
+    {
+      "domain": "ktpress.rw",
+      "condition": "Initial_Load",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 41.7533,
+      "new_tracker_share_pct_mean": 41.75,
+      "delta_mean": -0.0033
+    },
+    {
+      "domain": "ktpress.rw",
+      "condition": "Rejected",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 45.1167,
+      "new_tracker_share_pct_mean": 45.1133,
+      "delta_mean": -0.0033
+    },
+    {
+      "domain": "mineduc.gov.rw",
+      "condition": "Accepted",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 19.81,
+      "new_tracker_share_pct_mean": 19.81,
+      "delta_mean": 0.0
+    },
+    {
+      "domain": "mineduc.gov.rw",
+      "condition": "Initial_Load",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 16.41,
+      "new_tracker_share_pct_mean": 16.41,
+      "delta_mean": 0.0
+    },
+    {
+      "domain": "mineduc.gov.rw",
+      "condition": "Rejected",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 16.4167,
+      "new_tracker_share_pct_mean": 16.4167,
+      "delta_mean": 0.0
+    },
+    {
+      "domain": "mtn.co.rw",
+      "condition": "Accepted",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 0.97,
+      "new_tracker_share_pct_mean": 0.97,
+      "delta_mean": 0.0
+    },
+    {
+      "domain": "mtn.co.rw",
+      "condition": "Initial_Load",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 0.97,
+      "new_tracker_share_pct_mean": 0.97,
+      "delta_mean": 0.0
+    },
+    {
+      "domain": "mtn.co.rw",
+      "condition": "Rejected",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 0.97,
+      "new_tracker_share_pct_mean": 0.97,
+      "delta_mean": 0.0
+    },
+    {
+      "domain": "newtimes.co.rw",
+      "condition": "Accepted",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 78.4733,
+      "new_tracker_share_pct_mean": 77.4567,
+      "delta_mean": -1.0167
+    },
+    {
+      "domain": "newtimes.co.rw",
+      "condition": "Initial_Load",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 77.3,
+      "new_tracker_share_pct_mean": 77.3,
+      "delta_mean": 0.0
+    },
+    {
+      "domain": "newtimes.co.rw",
+      "condition": "Rejected",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 77.2167,
+      "new_tracker_share_pct_mean": 77.1133,
+      "delta_mean": -0.1033
+    },
+    {
+      "domain": "rbc.gov.rw",
+      "condition": "Accepted",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 11.61,
+      "new_tracker_share_pct_mean": 11.64,
+      "delta_mean": 0.03
+    },
+    {
+      "domain": "rbc.gov.rw",
+      "condition": "Initial_Load",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 10.7833,
+      "new_tracker_share_pct_mean": 10.7233,
+      "delta_mean": -0.06
+    },
+    {
+      "domain": "rbc.gov.rw",
+      "condition": "Rejected",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 10.7867,
+      "new_tracker_share_pct_mean": 10.8133,
+      "delta_mean": 0.0267
+    },
+    {
+      "domain": "rra.gov.rw",
+      "condition": "Accepted",
+      "runs": 1,
+      "old_tracker_share_pct_mean": 23.71,
+      "new_tracker_share_pct_mean": 23.71,
+      "delta_mean": 0.0
+    },
+    {
+      "domain": "umuseke.rw",
+      "condition": "Accepted",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 50.9833,
+      "new_tracker_share_pct_mean": 50.9833,
+      "delta_mean": 0.0
+    },
+    {
+      "domain": "umuseke.rw",
+      "condition": "Initial_Load",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 50.82,
+      "new_tracker_share_pct_mean": 50.82,
+      "delta_mean": 0.0
+    },
+    {
+      "domain": "umuseke.rw",
+      "condition": "Rejected",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 51.1533,
+      "new_tracker_share_pct_mean": 51.1533,
+      "delta_mean": 0.0
+    },
+    {
+      "domain": "ur.ac.rw",
+      "condition": "Accepted",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 1.3,
+      "new_tracker_share_pct_mean": 1.3,
+      "delta_mean": 0.0
+    },
+    {
+      "domain": "ur.ac.rw",
+      "condition": "Initial_Load",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 2.5433,
+      "new_tracker_share_pct_mean": 2.5433,
+      "delta_mean": 0.0
+    },
+    {
+      "domain": "ur.ac.rw",
+      "condition": "Rejected",
+      "runs": 3,
+      "old_tracker_share_pct_mean": 1.9633,
+      "new_tracker_share_pct_mean": 1.9633,
+      "delta_mean": 0.0
+    }
+  ]
+}

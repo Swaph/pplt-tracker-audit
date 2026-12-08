@@ -1,0 +1,155 @@
+{
+  "site_id": 22,
+  "domain": "bbc.com",
+  "category": "Benchmark",
+  "target_url": "https://www.bbc.com",
+  "actual_urls_seen": [
+    "https://www.bbc.com/"
+  ],
+  "condition": "Accepted",
+  "runs_completed": 3,
+  "runs_failed": 0,
+  "total_bytes_mean": 3138097.67,
+  "tracker_bytes_mean": 1435072.67,
+  "tracker_share_pct_mean": 45.7267,
+  "tracker_share_pct_stdev": 0.0252,
+  "post_reload_tracker_share_pct_mean": 0.0,
+  "banner_found": false,
+  "banner_interacted": false,
+  "cost_estimates": {
+    "mtn_daily_1500mb": {
+      "rwf_per_mb": 0.33,
+      "estimated_cost_rwf": 0.451635,
+      "reporting_anchor": true
+    },
+    "mtn_segmented_daily": {
+      "rwf_per_mb": 0.2,
+      "estimated_cost_rwf": 0.273718,
+      "reporting_anchor": false
+    },
+    "mtn_monthly_30gb": {
+      "rwf_per_mb": 0.33,
+      "estimated_cost_rwf": 0.451635,
+      "reporting_anchor": false
+    },
+    "airtel_daily_1gb": {
+      "rwf_per_mb": 0.2,
+      "estimated_cost_rwf": 0.273718,
+      "reporting_anchor": true
+    },
+    "airtel_48hr_3500mb": {
+      "rwf_per_mb": 0.14,
+      "estimated_cost_rwf": 0.191603,
+      "reporting_anchor": false
+    },
+    "airtel_smarta_30gb": {
+      "rwf_per_mb": 0.1,
+      "estimated_cost_rwf": 0.136859,
+      "reporting_anchor": false
+    },
+    "airtel_combo_60gb": {
+      "rwf_per_mb": 0.08,
+      "estimated_cost_rwf": 0.109487,
+      "reporting_anchor": true
+    },
+    "airtel_monthly_30gb": {
+      "rwf_per_mb": 0.33,
+      "estimated_cost_rwf": 0.451635,
+      "reporting_anchor": false
+    },
+    "rura_mtn_inbundle": {
+      "rwf_per_mb": 0.85,
+      "estimated_cost_rwf": 1.163303,
+      "reporting_anchor": true
+    },
+    "rura_airtel_inbundle": {
+      "rwf_per_mb": 0.23,
+      "estimated_cost_rwf": 0.314776,
+      "reporting_anchor": false
+    },
+    "mtn_out_of_bundle": {
+      "rwf_per_mb": 10.0,
+      "estimated_cost_rwf": 13.685919,
+      "reporting_anchor": false
+    },
+    "airtel_out_of_bundle": {
+      "rwf_per_mb": 5.0,
+      "estimated_cost_rwf": 6.84296,
+      "reporting_anchor": false
+    }
+  },
+  "rura_reference_quarter": "Q1_2026",
+  "rura_quarterly_tariffs": {
+    "MTN_Rwandacell": {
+      "Q2_2025": 0.9702,
+      "Q3_2025": 0.9594,
+      "Q4_2025": 0.8573,
+      "Q1_2026": 0.8463,
+      "Q2_2026": 0.9967
+    },
+    "Airtel_Rwanda": {
+      "Q2_2025": 0.2683,
+      "Q3_2025": 0.2475,
+      "Q4_2025": 0.2433,
+      "Q1_2026": 0.231,
+      "Q2_2026": 0.231
+    },
+    "National_ISP_Average": {
+      "Q2_2025": 0.8543,
+      "Q3_2025": 0.8328,
+      "Q4_2025": 0.7597,
+      "Q1_2026": 0.7556,
+      "Q2_2026": 0.7894
+    }
+  },
+  "run_summaries": [
+    {
+      "run_number": 1,
+      "status": "SUCCESS_NETWORKIDLE",
+      "run_status": "success",
+      "retry_attempts": 0,
+      "total_bytes": 3139341,
+      "tracker_bytes": 1436369,
+      "tracker_share_pct": 45.75,
+      "duration_s": 21.32,
+      "request_accounting": {
+        "total_requests": 182,
+        "har_transfer_size": 180,
+        "har_cached": 1,
+        "header_fallback": 1
+      }
+    },
+    {
+      "run_number": 2,
+      "status": "SUCCESS_NETWORKIDLE",
+      "run_status": "success",
+      "retry_attempts": 0,
+      "total_bytes": 3136477,
+      "tracker_bytes": 1433493,
+      "tracker_share_pct": 45.7,
+      "duration_s": 21.24,
+      "request_accounting": {
+        "total_requests": 182,
+        "har_transfer_size": 180,
+        "har_cached": 1,
+        "header_fallback": 1
+      }
+    },
+    {
+      "run_number": 3,
+      "status": "SUCCESS_NETWORKIDLE",
+      "run_status": "success",
+      "retry_attempts": 0,
+      "total_bytes": 3138475,
+      "tracker_bytes": 1435356,
+      "tracker_share_pct": 45.73,
+      "duration_s": 19.72,
+      "request_accounting": {
+        "total_requests": 177,
+        "har_transfer_size": 176,
+        "har_cached": 1,
+        "header_fallback": 0
+      }
+    }
+  ]
+}

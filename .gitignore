@@ -1,6 +1,15 @@
 tracker_results/
+tracker_results_v2/hars/
+tracker_results_v2/screenshots/
+tracker_results_v2/logs/
+tracker_results_v2/blocklists/
+tracker_results_s1_reclassified/hars/
+**/vantage_point.json
+**/run_log.txt
+data/domains/
+.bob/
+.idea/
 __pycache__/
 *.pyc
 *.pyo
 .env
-
